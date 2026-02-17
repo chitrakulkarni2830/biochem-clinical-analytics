@@ -1,0 +1,20 @@
+[
+    {
+        "CID": 5793,
+        "MolecularFormula": "C6H12O6",
+        "MolecularWeight": "180.16",
+        "InChIKey": "WQZGKKKJIJFFOK-GASJEMHNSA-N"
+    },
+    {
+        "CID": 588,
+        "MolecularFormula": "C4H7N3O",
+        "MolecularWeight": "113.12",
+        "InChIKey": "DDRJAANPRJIHGJ-UHFFFAOYSA-N"
+    },
+    {
+        "CID": 5997,
+        "MolecularFormula": "C27H46O",
+        "MolecularWeight": "386.7",
+        "InChIKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+    }
+]
